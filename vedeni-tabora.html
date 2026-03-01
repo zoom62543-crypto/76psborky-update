@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedení tábora - 76 PS Borky</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-text">
+                        <h1><a href="index.html">76 PS Borky</a></h1>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Domů</a></li>
+                        <li><a href="o-nas.html">O nás</a></li>
+                        <li><a href="jak-to-u-nas-chodi.html">Jak to u nás chodí</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="vedeni-tabora.html" class="active">Vedení tábora</a></li>
+                        <li><a href="kontaktujte-nas.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero-banner" style="min-height: 350px;">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1600&h=600&fit=crop" alt="Vedoucí tábora" class="hero-bg">
+        <div class="container">
+            <h1>Vedení tábora</h1>
+            <p>Seznamte se s oddaným týmem za každým letním dobrodružstvím</p>
+        </div>
+    </div>
+
+    <div class="countdown-banner">
+        <div class="container">
+            <div class="countdown-content">
+                <h2>Tábor začíná za</h2>
+                <div id="countdown" class="countdown-timer">
+                    <div class="countdown-item"><span id="days" class="countdown-number">0</span><span class="countdown-label">Dní</span></div>
+                    <div class="countdown-item"><span id="hours" class="countdown-number">0</span><span class="countdown-label">Hodin</span></div>
+                    <div class="countdown-item"><span id="minutes" class="countdown-number">0</span><span class="countdown-label">Minut</span></div>
+                    <div class="countdown-item"><span id="seconds" class="countdown-number">0</span><span class="countdown-label">Sekund</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <!-- Intro Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Tým s historií</h2>
+                <div class="section-divider"></div>
+                
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <div style="background: #f9f9f9; padding: 1.5rem; border-radius: 10px; margin: 1rem 0; border: 2px solid rgba(255, 155, 36, 0.25);">
+                        <h3 style="margin-top: 0; color: #2c3e50; font-family: 'Baloo 2', cursive;">Náš příběh</h3>
+                        <p style="margin-bottom: 0; color: #555;">Náš tábor vedou lidé, kteří sami na 76 PS Borky vyrostli. Většina našich vedoucích začínala jako táborníci, stali se instruktory a nakonec vedoucími tábora. Tato kontinuita zajišťuje, že udržujeme naše tradice a zároveň každý rok přinášíme čerstvou energii.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leadership Team Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Vedení tábora</h2>
+                <div class="section-divider"></div>
+                
+                <div class="team-grid" style="max-width: 800px; margin: 0 auto;">
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" alt="Hlavní vedoucí" class="avatar">
+                        <h4>Michal</h4>
+                        <p>Hlavní vedoucí</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-placeholder">S</div>
+                        <h4>Simča</h4>
+                        <p>Zástupce hl. vedoucího</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-placeholder">V</div>
+                        <h4>Verča</h4>
+                        <p>Zdravotník</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=face" alt="Kuchařka" class="avatar">
+                        <h4>Maruška</h4>
+                        <p>Kuchařka</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-placeholder">S</div>
+                        <h4>Seto</h4>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Program Coordinators Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">CTH</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Zodpovědní za celotáborovou hru a všechny aktivity</p>
+                
+                <div class="team-grid" style="max-width: 400px; margin: 0 auto;">
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&crop=face" alt="Hlavní CTH" class="avatar">
+                        <h4>Maruška</h4>
+                        <p>Hlavní CTH</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop&crop=face" alt="Hlavní CTH" class="avatar">
+                        <h4>Simča</h4>
+                        <p>Hlavní CTH</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Group Leaders Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Oddíloví vedoucí</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Pracují přímo s dětmi, vedou denní aktivity a zajišťují bezpečnost</p>
+
+                <div class="team-grid" style="max-width: 800px; margin: 0 auto;">
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop&crop=face" alt="Oddílový vedoucí" class="avatar">
+                        <h4>Michal</h4>
+                        <p>Oddílový vedoucí</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&h=200&fit=crop&crop=face" alt="Oddílový vedoucí" class="avatar">
+                        <h4>Lukáš</h4>
+                        <p>Oddílový vedoucí</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&h=200&fit=crop&crop=face" alt="Oddílová vedoucí" class="avatar">
+                        <h4>Denča</h4>
+                        <p>Oddílová vedoucí</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=200&h=200&fit=crop&crop=face" alt="Oddílový vedoucí" class="avatar">
+                        <h4>David</h4>
+                        <p>Oddílový vedoucí</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certification Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Školení a certifikace</h2>
+                <div class="section-divider"></div>
+                
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <div class="info-card-with-image">
+                        <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=300&h=300&fit=crop" alt="Bezpečnostní školení">
+                        <div class="card-content">
+                            <h3>Kvalifikovaný personál</h3>
+                            <p>Všichni členové týmu jsou vyškoleni a certifikováni podle standardů organizace Pionýr. To zahrnuje školení první pomoci, protokoly bezpečnosti dětí a certifikace specifické pro jednotlivé aktivity. Vaše děti jsou v kvalifikovaných a starostlivých rukou.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="btn-center">
+                        <a href="kontaktujte-nas.html" class="btn">Kontaktujte náš tým</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 76 PS Borky. Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+    <script src="countdown.js"></script>
+</body>
+</html>

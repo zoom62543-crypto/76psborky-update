@@ -1,0 +1,2151 @@
+/* ===========================================
+   76 PS Borky - Summer Camp Website
+   🔥 PREMIUM PROFESSIONAL DESIGN 🔥
+   =========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ============================================
+   ANIMATED GRADIENT MESH BACKGROUND
+   ============================================ */
+body {
+    font-family: 'Quicksand', sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background: linear-gradient(135deg, #fff9f0 0%, #fff 25%, #fff5eb 50%, #fff 75%, #fff9f0 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    position: relative;
+    overflow-x: hidden;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glowing Orbs */
+body::before {
+    content: '';
+    position: fixed;
+    top: 10%;
+    right: 5%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 155, 36, 0.4) 0%, rgba(255, 155, 36, 0.1) 40%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+    z-index: 0;
+    pointer-events: none;
+    animation: pulse 8s ease-in-out infinite, drift 20s ease-in-out infinite;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    bottom: 5%;
+    left: 0%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(255, 120, 50, 0.35) 0%, rgba(255, 155, 36, 0.1) 40%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+    animation: pulse 10s ease-in-out infinite reverse, drift 25s ease-in-out infinite reverse;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.8; }
+    50% { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes drift {
+    0%, 100% { transform: translate(0, 0); }
+    25% { transform: translate(50px, -30px); }
+    50% { transform: translate(20px, 40px); }
+    75% { transform: translate(-30px, 20px); }
+}
+
+/* Floating Particles */
+.particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: linear-gradient(135deg, #ff9b24, #ffb347);
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: float-particle 15s infinite ease-in-out;
+}
+
+.particle:nth-child(1) { left: 10%; top: 20%; animation-delay: 0s; animation-duration: 20s; }
+.particle:nth-child(2) { left: 20%; top: 80%; animation-delay: 2s; animation-duration: 18s; width: 8px; height: 8px; }
+.particle:nth-child(3) { left: 70%; top: 40%; animation-delay: 4s; animation-duration: 22s; width: 12px; height: 12px; }
+.particle:nth-child(4) { left: 90%; top: 70%; animation-delay: 1s; animation-duration: 16s; width: 6px; height: 6px; }
+.particle:nth-child(5) { left: 50%; top: 10%; animation-delay: 3s; animation-duration: 19s; }
+.particle:nth-child(6) { left: 30%; top: 60%; animation-delay: 5s; animation-duration: 21s; width: 14px; height: 14px; }
+
+@keyframes float-particle {
+    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+    25% { transform: translateY(-100px) rotate(90deg); opacity: 0.8; }
+    50% { transform: translateY(-50px) rotate(180deg); opacity: 0.4; }
+    75% { transform: translateY(-150px) rotate(270deg); opacity: 0.7; }
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===========================================
+   HEADER & NAVIGATION
+   =========================================== */
+/* ============================================
+   GLASSMORPHISM HEADER
+   ============================================ */
+.site-header {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 0.75rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 155, 36, 0.2);
+    box-shadow: 0 4px 30px rgba(255, 155, 36, 0.1);
+}
+
+.site-header::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        #ff6b35 15%, 
+        #ff9b24 30%, 
+        #ffb347 50%, 
+        #ff9b24 70%, 
+        #ff6b35 85%, 
+        transparent 100%);
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { opacity: 1; filter: brightness(1); }
+    50% { opacity: 0.8; filter: brightness(1.3); }
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    height: 6rem;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-text h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.6rem;
+    line-height: 1.2;
+    margin: 0;
+    font-weight: 400;
+}
+
+.logo-text h1 a {
+    background: linear-gradient(135deg, #2c3e50 0%, #ff6b35 50%, #ff9b24 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+    transition: background-position 0.5s ease;
+}
+
+.logo-text h1 a:hover {
+    background-position: 100% 50%;
+}
+
+.logo-text .tagline {
+    color: #666;
+    font-size: 0.75rem;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Navigation */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.main-nav li a {
+    display: block;
+    padding: 10px 18px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-radius: 30px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.main-nav li a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transition: left 0.5s;
+}
+
+.main-nav li a:hover::before {
+    left: 100%;
+}
+
+.main-nav li a:hover {
+    background: linear-gradient(135deg, #ff6b35 0%, #ff9b24 50%, #ffb347 100%);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 155, 36, 0.4);
+}
+
+.main-nav li a.active {
+    background: linear-gradient(135deg, #ff9b24 0%, #ffb347 100%);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(255, 155, 36, 0.3);
+}
+
+/* ===========================================
+   HERO SECTION - STUNNING VISUALS
+   =========================================== */
+.hero-banner {
+    position: relative;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+    color: #fff;
+}
+
+/* Animated gradient overlay */
+.hero-banner::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 107, 53, 0.3) 0%,
+        rgba(0, 0, 0, 0.5) 50%,
+        rgba(255, 155, 36, 0.2) 100%
+    );
+    z-index: 1;
+    animation: heroGradient 10s ease infinite;
+}
+
+@keyframes heroGradient {
+    0%, 100% { 
+        background: linear-gradient(135deg, rgba(255, 107, 53, 0.3) 0%, rgba(0, 0, 0, 0.5) 50%, rgba(255, 155, 36, 0.2) 100%);
+    }
+    50% { 
+        background: linear-gradient(135deg, rgba(255, 155, 36, 0.3) 0%, rgba(0, 0, 0, 0.6) 50%, rgba(255, 107, 53, 0.2) 100%);
+    }
+}
+
+/* Floating decorative shapes in hero */
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    width: 150px;
+    height: 150px;
+    border: 3px solid rgba(255, 155, 36, 0.5);
+    border-radius: 50%;
+    z-index: 2;
+    animation: rotate-slow 20s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes rotate-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.hero-banner .hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: slowZoom 30s ease-in-out infinite alternate;
+}
+
+@keyframes slowZoom {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+}
+
+.hero-banner .container {
+    position: relative;
+    z-index: 3;
+}
+
+.hero-banner h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+    color: #fff;
+    text-shadow: 0 4px 30px rgba(0,0,0,0.5), 0 0 60px rgba(255, 155, 36, 0.3);
+    animation: titleGlow 3s ease-in-out infinite;
+}
+
+@keyframes titleGlow {
+    0%, 100% { text-shadow: 0 4px 30px rgba(0,0,0,0.5), 0 0 60px rgba(255, 155, 36, 0.3); }
+    50% { text-shadow: 0 4px 30px rgba(0,0,0,0.5), 0 0 80px rgba(255, 155, 36, 0.5); }
+}
+
+.hero-banner p {
+    font-size: 1.15rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-weight: 600;
+    color: #fff;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+
+/* ===========================================
+   COUNTDOWN BANNER
+   =========================================== */
+/* ============================================
+   WAVE DIVIDER & HERO SHAPES
+   ============================================ */
+.wave-divider {
+    position: relative;
+    margin-top: -10px;
+    z-index: 5;
+}
+
+.wave-divider svg {
+    display: block;
+    width: 100%;
+    height: 80px;
+}
+
+.hero-shape {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.hero-shape-1 {
+    width: 100px;
+    height: 100px;
+    border: 3px solid rgba(255, 155, 36, 0.4);
+    top: 15%;
+    left: 8%;
+    animation: float-shape 6s ease-in-out infinite;
+}
+
+.hero-shape-2 {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 155, 36, 0.2);
+    bottom: 25%;
+    right: 12%;
+    animation: float-shape 8s ease-in-out infinite reverse;
+}
+
+.hero-shape-3 {
+    width: 40px;
+    height: 40px;
+    border: 2px solid rgba(255, 179, 71, 0.5);
+    top: 60%;
+    left: 15%;
+    animation: float-shape 7s ease-in-out infinite 1s;
+}
+
+@keyframes float-shape {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(180deg); }
+}
+
+/* ============================================
+   COUNTDOWN BANNER - PREMIUM
+   ============================================ */
+.countdown-banner {
+    background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%);
+    padding: 2rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.countdown-banner::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent 10%, #ff9b24 30%, #ff9b24 70%, transparent 90%);
+}
+
+.countdown-content h2 {
+    color: #fff;
+    font-family: 'Baloo 2', cursive;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.countdown-item {
+    background: linear-gradient(135deg, #ff6b35 0%, #ff9b24 100%);
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    min-width: 85px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+
+
+.countdown-number {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2.2rem;
+    color: #fff;
+    display: block;
+    line-height: 1;
+    font-weight: 400;
+}
+
+.countdown-label {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    display: block;
+}
+
+/* ===========================================
+   SECTIONS - PREMIUM VISUAL DESIGN
+   =========================================== */
+.section {
+    padding: 5rem 0;
+    background: #fff;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 0;
+    overflow: hidden;
+}
+
+.section:nth-child(even) {
+    background: linear-gradient(180deg, #fff9f0 0%, #fff 100%);
+}
+
+
+.section-title {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #2c3e50 0%, #ff6b35 50%, #ff9b24 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-align: center;
+    margin-bottom: 0;
+    font-weight: 400;
+    animation: gradientText 5s ease infinite;
+}
+
+@keyframes gradientText {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 1.15rem;
+    margin-bottom: 2.5rem;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.section-divider {
+    width: 80px;
+    height: 4px;
+    background: #ff9b24;
+    margin: 0 auto 1.5rem;
+    border-radius: 4px;
+}
+
+/* ===========================================
+   PHOTO CARDS
+   =========================================== */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.photo-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    height: 280px;
+}
+
+.photo-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 107, 53, 0.3) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 1;
+}
+
+
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+
+
+.photo-card-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 3rem 1.5rem 1.5rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.5) 70%, transparent 100%);
+    z-index: 2;
+    transform: translateY(0);
+    opacity: 1;
+}
+
+
+
+.photo-card h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.photo-card p {
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ===========================================
+   IMAGE GALLERY - PREMIUM
+   =========================================== */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.image-grid img {
+    width: 100%;
+}
+
+
+.image-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* ===========================================
+   MAIN CONTENT & PAGE CONTENT
+   =========================================== */
+.main-content {
+    padding: 0;
+    background: #f5f5f5;
+    position: relative;
+    z-index: 1;
+}
+
+.page-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    background: #fff;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* All text in page-content is LEFT aligned for consistency */
+.page-content h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: 400;
+}
+
+.page-content h2 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin: 3rem 0 1rem;
+    font-weight: 400;
+    padding-top: 2rem;
+    border-top: 2px solid #eee;
+}
+
+.page-content h2:first-of-type {
+    margin-top: 2rem;
+    padding-top: 0;
+    border-top: none;
+}
+
+.page-content h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.2rem;
+    color: #ff9b24;
+    margin: 1.5rem 0 0.75rem;
+    font-weight: 400;
+}
+
+.page-content p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.page-content .intro-text {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #eee;
+}
+
+/* ===========================================
+   STATS
+   =========================================== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin: 3rem 0;
+    padding: 0;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 249, 240, 0.9) 100%);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(255, 107, 53, 0.1);
+    border: 2px solid rgba(255, 155, 36, 0.25);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+
+.stat-number {
+    font-family: 'Baloo 2', cursive;
+    font-size: 3rem;
+    background: linear-gradient(135deg, #ff6b35 0%, #ff9b24 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.stat-label {
+    color: #555;
+    font-size: 1rem;
+    margin-top: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ===========================================
+   BUTTONS
+   =========================================== */
+/* ============================================
+   PREMIUM BUTTONS
+   ============================================ */
+.btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: linear-gradient(135deg, #ff6b35 0%, #ff9b24 50%, #ffb347 100%);
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Baloo 2', cursive;
+    font-weight: 400;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 8px 30px rgba(255,107,53,0.4), 0 0 0 0 rgba(255, 155, 36, 0.5);
+    position: relative;
+    overflow: hidden;
+    border: none;
+    cursor: pointer;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    background: linear-gradient(135deg, #ff6b35, #ff9b24, #ffb347, #ff9b24, #ff6b35);
+    border-radius: 50px;
+    z-index: -1;
+    filter: blur(15px);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(255,107,53,0.5), 0 0 0 4px rgba(255, 155, 36, 0.2);
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:hover::after {
+    opacity: 0.6;
+}
+
+.btn-center {
+    text-align: center;
+    margin: 2.5rem 0;
+    padding-top: 2rem;
+    border-top: 2px solid #eee;
+}
+
+/* ===========================================
+   INFO CARDS
+   =========================================== */
+.info-card {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1rem 0;
+    border-left: 4px solid #ff9b24;
+}
+
+.info-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.info-card p {
+    margin-bottom: 0;
+    color: #555;
+}
+
+.info-card-with-image {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1rem 0;
+    border-left: 4px solid #ff9b24;
+}
+
+.info-card-with-image img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.info-card-with-image .card-content {
+    flex: 1;
+}
+
+.info-card-with-image .card-content h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.info-card-with-image .card-content p {
+    margin-bottom: 0;
+}
+
+/* ===========================================
+   CONTACT INFO BOX
+   =========================================== */
+.contact-info {
+    background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+    color: #333;
+    padding: 2.5rem;
+    border-radius: 20px;
+    margin: 0 0 2rem 0;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    border: 2px solid rgba(255, 155, 36, 0.25);
+}
+
+
+.contact-info h3 {
+    color: #2c3e50;
+    font-family: 'Baloo 2', cursive;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.contact-info p {
+    color: #444;
+    margin: 0.5rem 0;
+}
+
+.contact-info a {
+    color: #ff6b35;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-info a:hover {
+    color: #ff9b24;
+}
+
+.contact-info strong {
+    color: #ff9b24;
+}
+
+/* ===========================================
+   TEAM GRID
+   =========================================== */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.team-card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 1.25rem 1rem;
+    text-align: center;
+}
+
+.team-card .avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 0 auto 0.75rem;
+    object-fit: cover;
+    border: 3px solid #ff9b24;
+}
+
+.team-card .avatar-placeholder {
+    width: 120px;
+    height: 120px;
+    background: #ff9b24;
+    border-radius: 50%;
+    margin: 0 auto 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.5rem;
+}
+
+.team-card h4 {
+    font-family: 'Baloo 2', cursive;
+    color: #2c3e50;
+    margin-bottom: 0.25rem;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.team-card p {
+    color: #666;
+    font-size: 0.8rem;
+    margin: 0;
+    text-align: center;
+}
+
+/* ===========================================
+   IMAGE BREAK (Full Width)
+   =========================================== */
+.image-break {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+}
+
+.image-break img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-break-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.image-break-overlay h2 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+    font-weight: 400;
+    color: #fff;
+}
+
+.image-break-overlay p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+    color: #fff;
+}
+
+/* ===========================================
+   FOOTER
+   =========================================== */
+/* ============================================
+   PREMIUM FOOTER
+   ============================================ */
+.site-footer {
+    background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%);
+    color: #fff;
+    padding: 3rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.site-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6b35, #ff9b24, #ffb347, #ff9b24, #ff6b35);
+}
+
+.site-footer::after {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    right: -100px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 155, 36, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.site-footer p {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.95rem;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===========================================
+   RESPONSIVE
+   =========================================== */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .main-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .main-nav li a {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .hero-banner {
+        min-height: 350px;
+    }
+    
+    .hero-banner h1 {
+        font-size: 2rem;
+    }
+    
+    .countdown-item {
+        min-width: 65px;
+        padding: 0.75rem 1rem;
+    }
+    
+    .countdown-number {
+        font-size: 1.6rem;
+    }
+    
+    .page-content {
+        padding: 2rem 1rem;
+    }
+    
+    .page-content h1 {
+        font-size: 1.8rem;
+    }
+    
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .info-card-with-image {
+        flex-direction: column;
+    }
+    
+    .info-card-with-image img {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .image-break {
+        height: 250px;
+    }
+    
+    .image-break-overlay h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Hide SVGs from old WP content */
+.page-content > svg,
+.page-content p > svg {
+    display: none !important;
+}
+
+/* ============================================
+   ADDRESS CARDS - Contact Page
+   ============================================ */
+.address-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.address-card {
+    background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    border: 2px solid rgba(255, 155, 36, 0.25);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.address-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, #fff5eb 0%, #ffe8d4 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9b24;
+}
+
+.address-card h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 0.25rem;
+}
+
+.address-subtitle {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.address-details {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.address-details p {
+    margin: 0.3rem 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.address-ico {
+    background: linear-gradient(135deg, #ff9b24 0%, #ffb347 100%);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.address-ico span {
+    opacity: 0.85;
+}
+
+.address-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #ff9b24;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid #ff9b24;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.address-link:hover {
+    background: #ff9b24;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .address-cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .address-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* ============================================
+   DOWNLOADS SECTION - Contact Page
+   ============================================ */
+.downloads-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.download-category {
+    background: #fff;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.category-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #fff5eb 0%, #ffe8d4 100%);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9b24;
+    flex-shrink: 0;
+}
+
+.category-icon-green {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    color: #4caf50;
+}
+
+.category-header h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.25rem;
+    color: #333;
+    margin: 0;
+}
+
+.download-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.download-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: #f8f9fa;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.download-item:hover {
+    background: #fff5eb;
+    border-color: #ff9b24;
+    transform: translateX(5px);
+}
+
+.download-item-green:hover {
+    background: #e8f5e9;
+    border-color: #4caf50;
+}
+
+.download-icon {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9b24;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    flex-shrink: 0;
+}
+
+.download-item-green .download-icon {
+    color: #4caf50;
+}
+
+.download-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.download-name {
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.download-type {
+    font-size: 0.75rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.download-action {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #ff9b24 0%, #ffb347 100%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+}
+
+.download-item-green .download-action {
+    background: linear-gradient(135deg, #4caf50 0%, #81c784 100%);
+}
+
+.download-item:hover .download-action {
+    opacity: 1;
+    transform: scale(1);
+}
+
+@media (max-width: 900px) {
+    .downloads-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .download-category {
+        padding: 1.5rem 1rem;
+    }
+    
+    .download-item {
+        padding: 0.875rem 1rem;
+    }
+    
+    .download-icon {
+        width: 38px;
+        height: 38px;
+    }
+    
+    .download-name {
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================
+   FEATURE CARDS - Why Choose Us Section
+   ============================================ */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+    border-radius: 24px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+    border: 2px solid rgba(255, 155, 36, 0.25);
+    transition: all 0.4s ease;
+}
+
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+
+
+.feature-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, #fff5eb 0%, #ffe8d4 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9b24;
+    transition: all 0.4s ease;
+}
+
+.feature-card h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.feature-number {
+    position: absolute;
+    bottom: -20px;
+    right: -10px;
+    font-family: 'Baloo 2', cursive;
+    font-size: 6rem;
+    font-weight: 700;
+    color: rgba(255, 155, 36, 0.08);
+    line-height: 1;
+    pointer-events: none;
+}
+
+@media (max-width: 900px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        gap: 1.5rem;
+    }
+    
+    .feature-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .feature-number {
+        font-size: 4rem;
+    }
+}
+
+/* ============================================
+   DETAIL SECTIONS - How We Work Page
+   ============================================ */
+.detail-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.detail-section-reverse {
+    direction: rtl;
+}
+
+.detail-section-reverse > * {
+    direction: ltr;
+}
+
+.detail-image {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+.detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.detail-content h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.6rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.detail-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.detail-list li {
+    padding: 0.75rem 0;
+    padding-left: 2rem;
+    position: relative;
+    color: #555;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.detail-list li:last-child {
+    border-bottom: none;
+}
+
+.detail-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #ff9b24;
+    font-weight: bold;
+}
+
+.detail-note {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: #fff5eb;
+    border-radius: 10px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Info Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.info-box {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+
+
+.info-box-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 1.25rem;
+    background: linear-gradient(135deg, #fff5eb 0%, #ffe8d4 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9b24;
+}
+
+.info-box h4 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.15rem;
+    color: #333;
+    margin-bottom: 0.75rem;
+}
+
+.info-box p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Highlight Box */
+.highlight-box {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: linear-gradient(135deg, #ff9b24 0%, #ffb347 100%);
+    border-radius: 20px;
+    padding: 2rem 2.5rem;
+    max-width: 800px;
+    margin: 3rem auto 0;
+    color: white;
+}
+
+.highlight-icon {
+    font-size: 3rem;
+    flex-shrink: 0;
+}
+
+.highlight-content h4 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.highlight-content p {
+    opacity: 0.95;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .detail-section {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .detail-section-reverse {
+        direction: ltr;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .highlight-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* ============================================
+   STORY SECTION - About Page
+   ============================================ */
+.story-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.story-content {
+    position: relative;
+}
+
+.story-year {
+    font-family: 'Baloo 2', cursive;
+    font-size: 5rem;
+    font-weight: 700;
+    color: rgba(255, 155, 36, 0.15);
+    line-height: 1;
+    margin-bottom: -1rem;
+}
+
+.story-content h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.story-content p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.story-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 150px);
+    gap: 1rem;
+}
+
+.story-img {
+    border-radius: 15px;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.story-img:hover {
+    transform: scale(1.03);
+}
+
+.story-img-1 {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    height: 100%;
+}
+
+.story-img-2 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.story-img-3 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+/* Stats Row */
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    text-align: center;
+}
+
+.stat-box {
+    color: white;
+}
+
+.stat-number-large {
+    font-family: 'Baloo 2', cursive;
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label-large {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Certification Grid */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cert-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 155, 36, 0.25);
+}
+
+
+
+.cert-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, #ff9b24 0%, #ffb347 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.cert-card h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.cert-card p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+    .story-section {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .story-images {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 150px;
+    }
+    
+    .story-img-1 {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    
+    .stats-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .stat-number-large {
+        font-size: 2.5rem;
+    }
+    
+    .cert-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+/* ============================================
+   YEAR GRID - Gallery Page
+   ============================================ */
+.year-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.year-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1.5rem;
+    background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+    border-radius: 20px;
+    text-decoration: none;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    border: 2px solid rgba(255, 155, 36, 0.25);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+
+.year-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(255, 155, 36, 0.2);
+}
+
+.year-number {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2rem;
+    background: linear-gradient(135deg, #ff6b35 0%, #ff9b24 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.year-theme {
+    color: #666;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ============================================
+   FEATURE CARD LINK
+   ============================================ */
+.feature-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.feature-card-link:hover .feature-card {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 60px rgba(255, 155, 36, 0.15);
+}
+
+.feature-card-link:hover .feature-icon {
+    transform: scale(1.1) rotate(5deg);
+    background: linear-gradient(135deg, #ff9b24 0%, #ffb347 100%);
+    color: white;
+}
+
+/* ============================================
+   PIONYR LOGO
+   ============================================ */
+.pionyr-logo {
+    display: block;
+    max-width: 120px;
+    height: auto;
+    margin: 1.5rem auto 0;
+}
+
+/* ============================================
+   GALLERY OVERLAY
+   ============================================ */
+.gallery-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9000;
+}
+
+.gallery-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-overlay-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.gallery-overlay-panel {
+    position: relative;
+    z-index: 1;
+    background: #fff;
+    border-radius: 24px;
+    width: 90vw;
+    max-width: 1000px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 2.5rem;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(255, 155, 36, 0.25);
+}
+
+.gallery-overlay-close {
+    position: absolute;
+    top: 1rem;
+    right: 1.25rem;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s;
+    z-index: 2;
+}
+
+.gallery-overlay-close:hover {
+    color: #ff6b35;
+}
+
+.gallery-overlay-title {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.8rem;
+    color: #2c3e50;
+    text-align: center;
+    margin: 0 0 1.5rem;
+}
+
+.gallery-overlay-body {
+    min-height: 120px;
+}
+
+/* ============================================
+   GALLERY GRID (inside overlay)
+   ============================================ */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 0.6rem;
+}
+
+.gallery-thumb {
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    aspect-ratio: 1/1;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-thumb:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(255, 155, 36, 0.2);
+}
+
+.gallery-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ============================================
+   LIGHTBOX (full-screen photo viewer)
+   ============================================ */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+}
+
+.lightbox.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.92);
+}
+
+.lightbox-content {
+    position: relative;
+    z-index: 1;
+}
+
+.lightbox-content img {
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    z-index: 2;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2.5rem;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+    line-height: 1;
+}
+
+.lightbox-close:hover { opacity: 1; }
+
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    background: rgba(255, 155, 36, 0.85);
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.lightbox-prev:hover,
+.lightbox-next:hover { background: #ff6b35; }
+
+.lightbox-prev { left: 20px; }
+.lightbox-next { right: 20px; }
+
+.lightbox-counter {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    color: #fff;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 8px 20px;
+    border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+    .gallery-overlay-panel {
+        width: 95vw;
+        padding: 1.5rem;
+        border-radius: 16px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+        gap: 0.5rem;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    .lightbox-prev { left: 10px; }
+    .lightbox-next { right: 10px; }
+}

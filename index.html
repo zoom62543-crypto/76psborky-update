@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>76 PS Borky - Dětský letní tábor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-text">
+                        <h1><a href="index.html">76 PS Borky</a></h1>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Domů</a></li>
+                        <li><a href="o-nas.html">O nás</a></li>
+                        <li><a href="jak-to-u-nas-chodi.html">Jak to u nás chodí</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="vedeni-tabora.html">Vedení tábora</a></li>
+                        <li><a href="kontaktujte-nas.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero-banner">
+        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1600&h=800&fit=crop" alt="Děti na letním táboře" class="hero-bg">
+        <div class="container">
+            <h1>Tvoříme vzpomínky na celý život od roku 2000</h1>
+            <p>Prověřený letní tábor v srdci české přírody, kde děti získávají sebevědomí, přátelství a nezapomenutelné zážitky.</p>
+            <a href="kontaktujte-nas.html" class="btn">Přihlásit na léto 2025</a>
+        </div>
+    </div>
+
+    <!-- Countdown -->
+    <div class="countdown-banner">
+        <div class="container">
+            <div class="countdown-content">
+                <h2>Tábor začíná za</h2>
+                <div id="countdown" class="countdown-timer">
+                    <div class="countdown-item">
+                        <span id="days" class="countdown-number">0</span>
+                        <span class="countdown-label">Dní</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="hours" class="countdown-number">0</span>
+                        <span class="countdown-label">Hodin</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="minutes" class="countdown-number">0</span>
+                        <span class="countdown-label">Minut</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="seconds" class="countdown-number">0</span>
+                        <span class="countdown-label">Sekund</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <!-- Welcome Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Vítejte na 76 PS Borky</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Již více než 20 let pořádáme kvalitní letní tábory pro děti u vesnice Hrutov v krásném kraji Vysočina.</p>
+                
+            </div>
+        </div>
+
+        <!-- 2025 Theme Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Téma 2025: Páni Severu</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Každý rok má náš tábor pohlcující téma, které spojuje všechny aktivity.</p>
+                
+                <div style="max-width: 800px; margin: 0 auto; text-align: left;">
+                    <p style="color: #444; line-height: 1.8; margin-bottom: 2rem;">Toto léto se táborníci vydají na epické dobrodružství na zamrzlý sever, budou čelit výzvám, řešit záhady a spolupracovat, aby se stali legendárními Pány Severu.</p>
+                </div>
+                
+                <div class="image-grid">
+                    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=400&h=300&fit=crop" alt="Táborová aktivita 1">
+                    <img src="https://images.unsplash.com/photo-1526976668912-1a811878dd37?w=400&h=300&fit=crop" alt="Táborová aktivita 2">
+                    <img src="https://images.unsplash.com/photo-1495562569060-2eec283d3391?w=400&h=300&fit=crop" alt="Táborová aktivita 3">
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=400&h=300&fit=crop" alt="Táborová aktivita 4">
+                </div>
+                
+                <div class="btn-center">
+                    <a href="kontaktujte-nas.html" class="btn">Kontaktujte nás ohledně přihlášky</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Downloads Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Dokumenty ke stažení</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Stáhněte si potřebné formuláře pro přihlášení na tábor</p>
+                
+                <div class="downloads-container">
+                    <!-- Forms for Children -->
+                    <div class="download-category">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <h3>Formuláře pro děti</h3>
+                        </div>
+                        <div class="download-list">
+                            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIN-tfv2F_qQ7RHjvMgcakRxqWTAVf2Z-9-xzoHwZddJdKhQ/viewform" class="download-item" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Přihláška dítěte</span>
+                                    <span class="download-type">Online formulář</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                        <polyline points="15 3 21 3 21 9"/>
+                                        <line x1="10" y1="14" x2="21" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_de23295df53d4511911697710c3b86ef.pdf" class="download-item" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Posudek od lékaře</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_46a54074a2fc41fbb1b7f2e0a0672ca7.pdf" class="download-item" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">List účastníka</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_51d7f7ad3d8340d5ae0b1870c55d1c02.pdf" class="download-item" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">GDPR souhlas rodiče</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_fab2870dea034a95a0892a135f783082.pdf" class="download-item" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Žádost o volno</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_56d6fb07ea8642779066e13e21db9ad8.pdf" class="download-item" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Seznam věcí na tábor</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_b9703c5d57fc4633abeae6458ba034bb.pdf" class="download-item" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                                        <polyline points="21 15 16 10 5 21"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Seznam věcí - obrázky</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Forms for Instructors -->
+                    <div class="download-category">
+                        <div class="category-header">
+                            <div class="category-icon category-icon-green">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="8.5" cy="7" r="4"/>
+                                    <line x1="20" y1="8" x2="20" y2="14"/>
+                                    <line x1="23" y1="11" x2="17" y2="11"/>
+                                </svg>
+                            </div>
+                            <h3>Formuláře pro instruktory</h3>
+                        </div>
+                        <div class="download-list">
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_2923e98d785a4e9097ca30ab0de79c94.pdf" class="download-item download-item-green" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Přihláška instruktora</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_fd5fbc6886a74855b708966790d4a9b8.pdf" class="download-item download-item-green" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Posudek od lékaře</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://b71b3445-710a-4154-8130-1f49ca540584.filesusr.com/ugd/ee177a_11d27adb13954f6985f979d07502f0ca.pdf" class="download-item download-item-green" target="_blank">
+                                <div class="download-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                </div>
+                                <div class="download-info">
+                                    <span class="download-name">Žádost o příspěvek</span>
+                                    <span class="download-type">PDF</span>
+                                </div>
+                                <div class="download-action">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- What We Offer Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Co nabízíme</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Široká nabídka aktivit navržených tak, aby děti bavily, inspirovaly a rozvíjely.</p>
+                
+                <div class="photo-grid">
+                    <div class="photo-card">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&h=400&fit=crop" alt="Týmové aktivity">
+                        <div class="photo-card-overlay">
+                            <h3>Týmové hry</h3>
+                            <p>Aktivity rozvíjející spolupráci a trvalá přátelství</p>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <img src="https://images.unsplash.com/photo-1540479859555-17af45c78602?w=600&h=400&fit=crop" alt="Denní program">
+                        <div class="photo-card-overlay">
+                            <h3>Denní program</h3>
+                            <p>Vyvážený rozvrh sportu, kreativity a odpočinku</p>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&h=400&fit=crop" alt="Příroda a táboření">
+                        <div class="photo-card-overlay">
+                            <h3>Krásná příroda</h3>
+                            <p>Obklopeni lesy s nedalekým rybníkem na koupání</p>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <img src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?w=600&h=400&fit=crop" alt="Táborová hra">
+                        <div class="photo-card-overlay">
+                            <h3>Celotáborová hra</h3>
+                            <p>Pohlcující tematická dobrodružství po celou dobu tábora</p>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <img src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?w=600&h=400&fit=crop" alt="Vodní aktivity">
+                        <div class="photo-card-overlay">
+                            <h3>Vodní aktivity</h3>
+                            <p>Plavání a vodní hry na nedalekém rybníku</p>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=600&h=400&fit=crop" alt="Tvoření a řemesla">
+                        <div class="photo-card-overlay">
+                            <h3>Tvořivé dílny</h3>
+                            <p>Ruční práce, malování a tvůrčí vyjádření</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Full Width Image Break -->
+        <div class="image-break">
+            <img src="https://images.unsplash.com/photo-1517164850305-99a3e65bb47e?w=1600&h=500&fit=crop" alt="Děti si užívají venku">
+            <div class="image-break-overlay">
+                <div>
+                    <h2>Proč si rodiče vybírají nás</h2>
+                    <p>Zdraví a bezpečnost na prvním místě, zkušené vedení a důraz na osobní rozvoj</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Us Section -->
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Čím se odlišujeme</h2>
+                <div class="section-divider"></div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Osobní rozvoj</h3>
+                        <p>Děti se vrací domů sebevědomější, samostatnější a sociálně zdatnější. Náš program je navržen tak, aby je bezpečně rozvíjel.</p>
+                        <div class="feature-number">01</div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3>Zkušené vedení</h3>
+                        <p>Většina našich vedoucích vyrostla jako táborníci. Rozumí táborovému zážitku a s nadšením tvoří kouzlo pro nové generace.</p>
+                        <div class="feature-number">02</div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="M9 12l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h3>Zdraví a bezpečnost</h3>
+                        <p>Pravidelné zdravotní kontroly, zdravotník na místě a komplexní bezpečnostní protokoly vám dají klid.</p>
+                        <div class="feature-number">03</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 76 PS Borky. Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+    <script src="countdown.js"></script>
+</body>
+</html>
